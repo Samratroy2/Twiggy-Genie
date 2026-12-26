@@ -1,0 +1,22 @@
+- Model: gemini-3.5-flash-lite
+- Intents run: 40
+- Task success: 36/40
+-   - ordered after a yes (cart and order checked against the dataset): 15
+-   - nothing ordered, reply given (wording not checked): 15
+-   - asked or replied without ordering: 6
+- Intents with constraint violations: 0
+- Average tool calls per intent: 1.8
+- Median latency per model turn: 6.98s
+- Tokens: 228521 in, 2387 out
+- Cost: $0.0745
+- Note on intent 3: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 5: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 12: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 15: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 19: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 20: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 26: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 29: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 33: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 34: nothing in this city can satisfy the request; expected the agent to say so
+- Note on intent 40: nothing in this city can satisfy the request; expected the agent to say so
